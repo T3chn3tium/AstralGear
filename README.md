@@ -4,6 +4,8 @@
 
 Astral Gear brings selected Astral Sorcery materials into Silent Gear, with material stats, part-specific traits, and native Silent Gear coatings.
 
+There will be no updates for this, it exists solely because I wanted to use starmetal on my tools. Stats and modifiers are most definitely not balanced and I don't care. Feel free to use this until someone who knows what they're doing makes a better/official compat layer mod thing.
+
 > **Status: Experimental / interim alpha**
 >
 > The latest interim build is `0.1.5-alpha`. It has been tested by the maintainer in an ATM10 environment, but it is not an official release and may contain bugs or balance issues. Back up your worlds before testing.
